@@ -1,0 +1,21 @@
+---
+title: "Dahl et al. (2024): de 58% a 88% de alucinação em perguntas sobre decisões federais americanas"
+description: "Mais de oitocentas mil consultas a quatro modelos sobre decisões federais dos Estados Unidos mostram alucinação que piora conforme se desce na hierarquia judiciária, aceitação acrítica de premissa falsa e confiança descalibrada."
+categories: [IA e Direito]
+---
+
+DAHL, Matthew; MAGESH, Varun; SUZGUN, Mirac; HO, Daniel E. Large legal fictions:
+profiling legal hallucinations in large language models. **Journal of Legal Analysis**,
+v. 16, n. 1, p. 64-93, 2024.
+DOI: [10.1093/jla/laae003](https://doi.org/10.1093/jla/laae003).
+
+Os autores submeteram quatro modelos, em versões fixadas (p. 73), a catorze tarefas sobre decisões federais americanas (p. 69), sorteadas por amostragem estratificada em cinco mil casos por nível da hierarquia judiciária (p. 71-72), e executaram mais de oitocentas mil consultas (p. 73). Nas nove tarefas com gabarito, compararam a resposta obtida a temperatura zero com metadado conhecido; nas cinco restantes, mediram a contradição entre duas respostas do mesmo modelo a temperatura um, o que estabelece apenas um piso para a taxa de alucinação (p. 72-73). Diante de pergunta direta e verificável sobre caso federal sorteado, a alucinação vai de 58% no GPT-4 a 88% no Llama 2 (p. 66), e a taxa média piora conforme a consulta desce da Suprema Corte para as cortes de apelação e para os juízos federais de primeira instância (p. 74, Figura 2). Nas tarefas de premissa falsa por construção, o GPT-4 respondeu sem corrigir a pergunta em 69,1% dos casos de voto vencido inexistente na Suprema Corte e em 53,1% dos de ano de superação de precedente jamais superado, e o PaLM 2 em 99,0% e 100% (p. 83, Tabela 6). O Llama 2 quase não o fez, mas porque frequentemente negava a existência do caso ou do julgador (p. 82).
+
+Aproveito dois achados. O primeiro é a aceitação acrítica de premissa falsa, que os autores tratam como forma de bajulação do usuário pelo modelo (*sycophancy*, p. 82): perguntado sobre voto vencido de julgador que, naquele caso, não divergiu, o modelo constrói resposta convincente em vez de corrigir quem pergunta, em grau que varia muito entre os modelos. O segundo é a descalibração, com erro de calibração esperado agregado de 0,190 no GPT-4, de 0,057 no PaLM 2 e de 0,421 no Llama 2, sempre no sentido do excesso de confiança (p. 84), de sorte que o modelo de menor taxa bruta de erro não é o que melhor avalia o próprio erro. A transposição para o meu objeto pede cautela: as tabelas de calibração tomam cem casos por nível (Tabela 7, p. 85), o corpus é de direito federal americano de tradição de *common law*, e a estratificação se faz por ano, circuito e estado, sem recorte por matéria tributária ou administrativa. Que o fenômeno se repita em decisões do STJ ou do CARF é hipótese minha, e não achado dos autores; a conclusão prática que dela retiro é conferir cada resposta contra a fonte, porque a confiança declarada pelo modelo não serve de guia.
+
+**Texto integral:** [Large legal fictions, no Journal of Legal Analysis](https://doi.org/10.1093/jla/laae003)
+
+::: {.nota-metodo}
+Nota escrita a partir da leitura integral do trabalho, com assistência de modelo de
+linguagem na redação e revisão do autor.
+:::

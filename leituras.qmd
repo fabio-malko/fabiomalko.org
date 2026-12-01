@@ -5,6 +5,10 @@ toc: false
 listing:
   id: fichas
   contents:
+    - leituras/dahl-2024.qmd
+    - leituras/tinarrage-2025.qmd
+    - leituras/bonat-2025.qmd
+    - leituras/drapal-2023.qmd
     - leituras/jia-2026.qmd
     - leituras/ghosh-2026.qmd
     - leituras/asgari-2026.qmd

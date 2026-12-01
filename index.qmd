@@ -7,9 +7,9 @@ listing:
     # Ordem manual: as três notas mais recentes, na mesma ordem do topo de leituras.qmd.
     # Ao publicar nota nova, atualizar aqui também.
     contents:
-      - leituras/jia-2026.qmd
-      - leituras/ghosh-2026.qmd
-      - leituras/asgari-2026.qmd
+      - leituras/dahl-2024.qmd
+      - leituras/tinarrage-2025.qmd
+      - leituras/bonat-2025.qmd
     type: grid
     grid-columns: 3
     sort: false
@@ -54,7 +54,7 @@ Econômico. Advogado e contabilista; o que escrevo nasce de problemas reais e vo
 [decisões do STJ no corpus da dissertação (ICMS, ISS, ITBI e ITCMD)]{.legenda}
 :::
 ::: {.indicador}
-[98]{.numero}
+[102]{.numero}
 [notas de leitura sobre trabalhos de outros autores]{.legenda}
 :::
 ::: {.indicador}
@@ -62,7 +62,7 @@ Econômico. Advogado e contabilista; o que escrevo nasce de problemas reais e vo
 [publicações próprias com referência, veículo e DOI]{.legenda}
 :::
 ::: {.indicador}
-[5 + 20]{.numero}
+[6 + 20]{.numero}
 [ações no STF e processos nos tribunais com a reforma por objeto, acompanhados pelo Observatório]{.legenda}
 :::
 :::
@@ -121,7 +121,7 @@ de IBS e CBS no DataJud, cada um com ficha, cronologia e link para a íntegra.
 
 ::: {.placar}
 ::: {}
-[5]{.numero}
+[6]{.numero}
 [ações de controle concentrado no STF]{.legenda}
 :::
 ::: {}

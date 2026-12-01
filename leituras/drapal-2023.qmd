@@ -1,0 +1,22 @@
+---
+title: "Drápal, Westermann e Savelka (2023): GPT-4 na análise temática de 785 condenações por furto"
+description: "O modelo gera os códigos iniciais e classifica os casos nos temas, com o pesquisador intervindo entre as etapas; a devolutiva em linguagem natural elevou de 72,6% para 88,8% os códigos completos."
+categories: [IA e Direito, Método de pesquisa]
+---
+
+DRÁPAL, Jakub; WESTERMANN, Hannes; SAVELKA, Jaromir. Using large language models to
+support thematic analysis in empirical legal studies. In: **Legal knowledge and information
+systems**: JURIX 2023. [S. l.]: IOS Press, 2023. (Frontiers in Artificial Intelligence and
+Applications).
+DOI: [10.3233/FAIA230965](https://doi.org/10.3233/FAIA230965).
+
+O trabalho aplica o GPT-4 à geração dos códigos iniciais e à busca de temas da análise temática e, em seguida, à classificação dos casos nos temas, sobre 785 descrições de fato de condenações de réu adulto por furto proferidas por tribunais tchecos em 2017, com ligeira sobre-representação dos delitos mais graves (p. 3). O modelo operou com temperatura zero (p. 4). Um dos autores avaliou os códigos gerados e formulou instruções em linguagem natural, com orientações positivas e negativas e três exemplos de código desejável (p. 6-7), e a proporção de códigos que dizem a um só tempo como o furto ocorreu e o que foi subtraído subiu de 72,6% para 88,8% (p. 7, Tabela 1). A avaliação foi manual e feita por quem sabia em que rodada o código fora gerado, limite que os autores registram (p. 7, nota 6). Na classificação dos casos nos catorze temas descobertos manualmente por três estudantes de direito (p. 4), o recall na primeira sugestão foi de 0,66 e nas três primeiras de 0,82, e na primeira sugestão variou de 0,14, no tema *robbing of cellars*, a 1,0, no furto de energia (p. 8, Tabela 3).
+
+O que aproveito é a intervenção humana posta entre as etapas, que conserva no pesquisador a decisão sobre o esquema de códigos e que me serve de modelo, ponte que é interpretação minha, para a extração de campos do acórdão administrativo. A medida do ganho restringe-se à devolutiva sobre os códigos iniciais; quanto à classificação nos temas, os autores deixam o teste da devolutiva para trabalho futuro (p. 8-9), e na descoberta autônoma de temas o modelo chegou a oito, contra catorze dos avaliadores humanos (p. 8). Os autores lembram, com apoio em De Paoli e em Jiang e outros, que o pesquisador de análise qualitativa exige plena agência sobre o processo, e acrescentam que a natureza de caixa-preta dos modelos proprietários é especialmente problemática desse ponto de vista (p. 9). Fica em aberto o ponto que persigo na tese: o trabalho trata a temperatura zero como ausência de aleatoriedade (p. 4) e não registra reexecução do mesmo comando para verificar se a saída se repete.
+
+**Texto integral:** [Using large language models to support thematic analysis, na IOS Press](https://doi.org/10.3233/FAIA230965)
+
+::: {.nota-metodo}
+Nota escrita a partir da leitura integral do trabalho, com assistência de modelo de
+linguagem na redação e revisão do autor.
+:::

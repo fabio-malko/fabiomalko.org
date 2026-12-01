@@ -1,0 +1,19 @@
+---
+title: "Bonat (2025): o OSIRIS acerta 91% das fases da execução fiscal, e o ganho de tempo e de custo segue como inferência"
+description: "Avaliação do projeto OSIRIS, de IA para a execução fiscal do Distrito Federal, com precisão de 82% a 91% na previsão de estados, fases e atos; as autoras reconhecem que a comparação de tempo e custo com e sem a ferramenta ainda não foi feita."
+categories: [Direito Tributário]
+---
+
+BONAT, Debora; MELO, Izabela Frota. Inteligência Artificial (IA) aplicada à execução fiscal: uma avaliação do projeto OSIRIS frente ao paradoxo da ineficiência judicial. **Revista Brasileira de Direito**, Passo Fundo, v. 21, n. 3, e5269, set./dez. 2025.
+DOI: [10.18256/2238-0604.2025.v21i3.5269](https://doi.org/10.18256/2238-0604.2025.v21i3.5269).
+
+O artigo avalia o OSIRIS, projeto de IA para a execução fiscal, desenvolvido pela UnB com a PGDF e o TJDFT, diante do paradoxo entre a aparente simplicidade do rito da Lei 6.830/1980 e a variabilidade fática dos processos (p. 2-3, 9). O contexto vem do Justiça em Números 2024, em que as execuções fiscais são 31% dos casos pendentes, com congestionamento de 87,8% (p. 4), e da pesquisa FDRP/USP e IPEA sobre a Vara de Execuções Fiscais do DF, com custo médio total de R$ 28.964 (p. 8) e duração média de 2.464 dias contra 166,37 minutos de tempo operacional (p. 6), números que o próprio artigo não mantém estáveis: à p. 7 grafa 2.664 dias, e a tabela da p. 8 aponta 123 minutos de atividades. A equipe rotulou à mão 33.139 atos para um classificador supervisionado (p. 12) e, a partir de maio de 2024, passou a um modelo de linguagem em estrutura multifásica, com 58 estados e 316 atos processuais (p. 13); na versão final, o ato é identificado em cascata de três etapas, com expressões regulares, similaridade por *embedding* e *prompting* (p. 14). Os resultados, atribuídos a Braz et al. (2025), são precisão de 97% nos 72% de casos processados por padrões e, na avaliação de janeiro de 2025, 82% na previsão de estados, 91% na de fases e 88% na de atos, a US$ 0,07 por previsão e com 96% menos *tokens* (p. 15). As autoras deixam para pesquisa futura a comparação direta de tempo e custo com e sem a ferramenta (p. 16-17).
+
+O texto me serve porque trata de corpus brasileiro, em português e de contencioso tributário, com uma tarefa vizinha à extração de campos de decisões: classificar origem, ato, estado e fase de peças. Chama a atenção que o primeiro estágio da cascata, o de expressões regulares, processa 72% dos casos com 97% de precisão (p. 15); leio nisso, e a leitura é minha, um indício de que uma linha de base sem modelo generativo explica boa parte do desempenho, embora o artigo não a meça em separado nem a compare com o modelo de linguagem. Os limites pesam. Uma das autoras coordena o OSIRIS (p. 1), as duas assinam o trabalho de Braz et al. de onde vêm os índices (p. 18), e estes aparecem como percentuais agregados por nível, sem decomposição por campo, sem reexecução do mesmo comando e sem variância entre execuções. A economia de mais de oito horas por caso (p. 15) é inferida da precisão, e esse salto da acurácia agregada para o ganho operacional é o que minha tese põe em dúvida. O artigo descreve a interface em que avaliadores marcam acerto ou erro de cada campo (p. 14), mas não informa quantos eram nem o grau de concordância entre eles. A base é do TJDFT e da PGDF, e não do STJ ou do CARF, de modo que a transposição a acórdãos e a decisões administrativas depende de teste próprio.
+
+**Texto integral:** [Revista Brasileira de Direito, v. 21, n. 3, e5269, na fonte](https://seer.atitus.edu.br/index.php/revistadedireito/article/view/5269)
+
+::: {.nota-metodo}
+Nota escrita a partir da leitura integral do trabalho, com assistência de modelo de
+linguagem na redação e revisão do autor.
+:::

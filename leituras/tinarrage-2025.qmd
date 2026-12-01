@@ -1,0 +1,21 @@
+---
+title: "Tinarrage et al. (2025): TF-IDF com SVM supera o LSTM nas cinco súmulas vinculantes estudadas"
+description: "Classificadores por súmula, aplicados a 634.068 decisões do Supremo, reconstituem a série de casos semelhantes antes e depois de cada súmula vinculante, e a representação clássica rivaliza com os modelos profundos."
+categories: [IA e Direito, Método de pesquisa]
+---
+
+TINARRAGE, Raphaël; ENNES, Henrique; RESCK, Lucas; GOMES, Lucas T.; PONCIANO, Jean R.;
+POCO, Jorge. Empirical analysis of binding precedent efficiency in Brazilian Supreme Court
+via case classification. **Artificial Intelligence and Law**, 2025.
+DOI: [10.1007/s10506-025-09458-6](https://doi.org/10.1007/s10506-025-09458-6).
+
+Os autores treinaram um classificador binário por súmula, para as Súmulas Vinculantes 11, 14, 17, 26 e 37, sobre 29.743 decisões que citam alguma das dez súmulas mais citadas, com 830 exemplos positivos na Súmula 11 e 3.984 na Súmula 37 (p. 11, Tabela 1), suprimidos do texto o termo «súmula vinculante» e as datas (p. 16-17). Aplicaram esses classificadores a 634.068 decisões de direito administrativo, penal e processual penal do acervo do Supremo em Números, de 1989 a 2018, para reconstituir a série de casos semelhantes antes e depois de cada edição (p. 3, 11). No conjunto rotulado, comparando TF-IDF acoplada a três classificadores, LSTM, Longformer e expressão regular, o TF-IDF com máquina de vetores de suporte obteve o melhor F1 isolado nas Súmulas 11, 14 e 26, chegando a 99,1% na Súmula 14, empatou em 98,8% na Súmula 17 com a regressão logística e o Longformer e cedeu ao Longformer na Súmula 37, por 97,2% contra 96,9% (p. 19, Tabela 2). No acervo não rotulado, os autores relatam que os modelos profundos captaram eventos jurídicos que o TF-IDF deixou passar (p. 56) e que as decisões sobre o tema dos casos estudados aumentaram depois da edição da súmula, o que explicam por cinco hipóteses (p. 53-54).
+
+Aproveito a evidência brasileira de que uma representação clássica, sem modelo generativo, superou o LSTM nas cinco súmulas e o Longformer em três no conjunto rotulado; a leitura desse resultado como apoio à linha de base da minha tese é interpretação minha. A diferença é ligeira, nas palavras dos autores (p. 56), o Longformer empregado foi pré-treinado em inglês (p. 15), e o melhor F1 não garantiu a melhor generalização: na Súmula 11 o LSTM apontou milhares de decisões por conterem as palavras «uso» ou «nulidade» (p. 26), e na Súmula 14 só o TF-IDF com floresta aleatória seguiu a curva esperada (p. 28). Os autores admitem ainda viés de sobrevivência, pois só enxergam o que chegou ao Supremo (p. 55). Quanto ao que me interessa de perto, o trabalho reporta um valor por métrica, de uma única partição de teste, com validação cruzada ou conjunto de validação usados apenas para escolher hiperparâmetros (p. 14, 17), e não registra variância entre execuções, que é justamente onde pretendo entrar.
+
+**Texto integral:** [Empirical analysis of binding precedent efficiency, na Artificial Intelligence and Law](https://doi.org/10.1007/s10506-025-09458-6)
+
+::: {.nota-metodo}
+Nota escrita a partir da leitura integral do trabalho, com assistência de modelo de
+linguagem na redação e revisão do autor.
+:::
